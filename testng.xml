@@ -1,0 +1,2385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" thread-count="1">
+	<listeners>
+		<listener class-name="Utils.TestListener" />
+	</listeners>
+	<parameter name="browser" value="chrome" />
+	<test name="Verify that After click on the right button so is It working">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="clickonrightButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Verify that CollegeHai Latest Updates and Notifications Tab is visible on Homepage">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="validateTextSameOrMismatch" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Verify that user click on the right Button so is It working or not">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="ValidaterightButtonworkable" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate   Both the Button is working properly Left or right">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="ValidateFirstclickRightButtonThenLeft" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Print All the course name">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="PrintAlltheCoursesName" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="The same courses are appearing as per the expected courses">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="ValidateCoursesDynamically" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the Courses clickable">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="ValidateAllCoursesClickable" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate All the TagName and the String url same as per the expected">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="ValidateAllTheMatchingurl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate There is no page which have not found  404 page">
+		<classes>
+			<class name="Homepage.CollegeHai_Latest_Updates_And_Notifications">
+				<methods>
+					<include name="Pagenotfound404" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify that Header Search Bar is visible or not">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="VerifysearchBarIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Second search bar is visible">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="VerifySecondsearchBarIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Seach Box place holder">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="ValidateSearchBoxPlaceholder" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify that After click on the Search Bar Popup is visible ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="VerifyPopupIsOpens" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Verify that click on the second Search Bar button is working or not ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="CheckonsecondsearchoptionButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Total Number of the Courses ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="ValidateTotalcourses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the courses is Clickable of the Courses ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="ValidateAlltheUrl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the url  Coming from the Backened ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include
+						name="ValidateAlltheurlcomefrombackendAllurlCollegehai" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate If  User enter Invalid Input so No Data found Message is Appear ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="EnterInvalidInput" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate If Enter the Valid Input So It will take ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="EntersomethingwhichRelateData" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate User click on the Popup and Verify If user click on the Outside the window so popup close ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="ValidateIfUserClicksOutsidePopup_PopupCloses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="If Any url findout the 404 Page Not found ">
+		<classes>
+			<class name="Homepage.SearchBar">
+				<methods>
+					<include name="checkIfAnyUrlFound" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<!-- Home page Automation Test cases in the Discover button-->
+
+
+	<test name="Hover into the Discover button">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="HoverintoDiscover" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the courses Inside the Discover button ">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="ValidateAllTheCourses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Click All the courses ony by one ">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="ValidateAllCoursesNavigation" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Extract All the courses url one by one">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="ExtractCourseUrls" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the url inside the Discover button">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="validateDiscoverUrls" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="want to validate that on the Home page, after hovering over the Discover button and clicking on a course, where the text starts from">
+		<classes>
+			<class name="Homepage.Discover">
+				<methods>
+					<include name="VerifyAllTextsAreAligned" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Home page Automation Test cases in the Explore courses button-->
+
+	<test name="Validate Explore courses Div is visible on the Page">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="ValidateExploreCourses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Right and Left Button in the Explore Courses">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="ValidateRightOrLeftButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Print All the courses name Inside the Explore Courses">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="printAlltheCourses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate that on the Home page, the number of Explore Courses displayed matches the expected number of courses">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="CompareAllthePrintcoursesExpectedorNot" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Click All the Courses in the New Tab">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="clickCoursesInNewTab" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate if Any url found 404 page not found ">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="ValidateIfUrlNotFound" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate we click on the url so it will redirect into the samepage or not ">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include
+						name="ClickOnCourseButton_ShouldRedirectToExactPage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the course name and Course fees is visible">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include
+						name="ValidateAllthecourseFeesAndTotalcoursesvisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on the course button one by one And Validate Button is working properly">
+		<classes>
+			<class name="Homepage.ExploreCourses">
+				<methods>
+					<include name="clickOncourses" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Home page Automation Test cases in the Explore Now button-->
+
+	<test name="Hover Into the Explore Now button on the Home page Button">
+		<classes>
+			<class name="Homepage.ExploreNow">
+				<methods>
+					<include name="HoverExploreNowButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on the Courses one by one and Validate in the Explore Now button">
+		<classes>
+			<class name="Homepage.ExploreNow">
+				<methods>
+					<include name="clickOnOneByOneCoursesValidateCollege" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<!--<test name="Click on the Courses one And check All the courses clickable">
+		<classes>
+			<class name="Homepage.ExploreNow">
+				<methods>
+					<include name="ClickOnAllCoursesOneByOne" />
+				</methods>
+			</class>
+		</classes>
+	</test>-->
+	<test name="Click on the Courses one And check All the courses clickable">
+		<classes>
+			<class name="Homepage.ExploreNow">
+				<methods>
+					<include name="ClickOnAllCoursesOneByOne" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Home page Automation Test cases -->
+
+	<test name="Validate The check url on the Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="Checkurl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate The current Title of the Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="CheckCurrenttitle" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the Page source of the Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="Getpagesource" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate in the HomePage page is Esily scrollable">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="Scrollpage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Homepage scroll bottom to top or Top to bottom">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="ScrollPageToptoBottomorBottomTotop" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate After click on the SearchBox popup is open or not">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="Checkclickonsearchpopupopen" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the courses print into the Console">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="PasteAllthecoursesintheconsole" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the courses According to the Expected">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="VerifyCoursesMatchExpected" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Explore Button is clickable">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="VerifyExploreButtonClickable" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate  the Button for the StudyAbroad">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="CheckButtonStudyAbroad" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the Top studies to the Study on Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="CheckTopCitiesToStudy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the Explore Streams $ Degree">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="CheckExploreStreamDegree" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the right carousel is working on Latest upstream and Notification ">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include
+						name="clickontheRightButtonInCollegeHaiLatestUpdatesandNotifications" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the Explore Streams $ Degree On the Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="VerifyNeedCounselling" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate click on the About Us page">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="ClickonAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate click on the Arrow button in footer">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="ClickOnArrowbutton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the url in the Homepage">
+		<classes>
+			<class name="Homepage.HomePage">
+				<methods>
+					<include name="checkAllUrlsSimultaneouslyFor404" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Home page Automation Test cases for the Social Links -->
+
+	<test name="Validate click on the  FaceBook page">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="Clickonfacebook" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate click on the  Instagram  page">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="Clickoninstagram" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate click on the youTube page">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="ClickonYouTube" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate click on the xcom page">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="Clickonxcom" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate click on the Linkedin icon page">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="Linkedin" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate click on the Facebook button click backbutton user redirect into the college hai  ">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="Facebookbuttonbacknavigationcheck" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate After click on the Instagram button click on the backbutton redirect into the Homepage  ">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include
+						name="WhetherTheUserReturnsToCollegeHaiAfterComingFromInstagram" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate After click on the Youtube button click on the backbutton redirect into the Homepage  ">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="VerifyReturnToCollegeHaiAfterYouTubeClick" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate After click on the xcom button in Footer click on the backbutton redirect into the Homepage  ">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="VerifyReturnToCollegeHaiAfterClickingXcom" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate After click on the Linkedin button in Footer click on the backbutton redirect into the Homepage  ">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include
+						name="WhetherTheUserReturnsToCollegeHaiAfterComingFromLinkedin" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!--   -Home page Automation Test cases for the Footer-->
+
+	<test name="Verify All the Footer Links count And Text in the Homepage">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="VerifyFooterLinksCountAndText" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify click on All the Footer link in the Homepage">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="VerifyAlltheFooterUrlopen" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the expected URL for all the links present in the footer">
+		<classes>
+			<class name="Homepage.SocialLinks">
+				<methods>
+					<include name="VerifyAllTheFooterlinkMatched" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Home page Automation Test cases for the Top Cities To study -->
+
+	<test name="Validate the top cities Study visible on Homepage ">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="TopCitiesToStudy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the top cities study right button is working  ">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="CheckRightButtononTopCitiesToStudy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate right or left button is working  ">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="CheckLeftButtononTopCitiesToStudy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the city Name is visible">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="AllThecityNameisvisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Check whether the expected city matches the actual city.">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="ValidateTopCitiesListDynamic" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Check All the url is clickable in the Top cities to study">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="ONatimeclickAlltheurl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate All the url matched According to the expected url">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="ValidateAlltheurl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate if Any url found 404 page not found">
+		<classes>
+			<class name="Homepage.TopCitiesToStudy">
+				<methods>
+					<include name="IfAnyNoDataFoundpage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Home page Automation Test cases for the Study Abroad To study -->
+
+	<test name="Validate Study Board is visible on Homepage or not">
+		<classes>
+			<class name="Homepage.StudyAbroad">
+				<methods>
+					<include name="validateStudyAbroad" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Right button is working in the Study Abroad">
+		<classes>
+			<class name="Homepage.StudyAbroad">
+				<methods>
+					<include name="validaterightbuttonWorking" />
+				</methods>
+			</class>
+		</classes>
+
+	</test>
+	<test name="Verify inside the Country All have url or not Study Abraod tab">
+		<classes>
+			<class name="Homepage.StudyAbroad">
+				<methods>
+					<include name="ClickonAlltheCountry" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on all countries at once and verify that none of them lead to a 404 page">
+		<classes>
+			<class name="Homepage.StudyAbroad">
+				<methods>
+					<include name="ClickonAlltheCountry" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Match All the url expected url or Actual url match in Study Abroad">
+		<classes>
+			<class name="Homepage.StudyAbroad">
+				<methods>
+					<include name="MatchAllCityUrlsWithNavigation" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Collegeg Automation Test cases for the DiscoverCollege -->
+
+	<!-- Author -->
+
+
+	<test
+		name="Validate Click on the Author name and again come to the College page">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateAuthor" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate in the College page Author name is visible">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateAuthodfieldIsvisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Need to Validate click on the college inside the Author page.">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ClickonthecollegeInsideAuthorpage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the Url for the Author page Actural url or expected Url">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ClickoncollegeInsideAuthor" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Social Link is visible in the Author page">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="validateSocialLink" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate pages is visible in footer">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidatePagesinFooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Copyright near the footer">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateCopyrightInfooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate footer is visible in the Author page">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidatefooterIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate How many college names are showing in the footer">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="VerifyFootercountlink" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Explore Button is visible in Header">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateExploreButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Search Box  is visible in Author Header">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="Validatesearchbox" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate ExploreNow  is visible in Author Header">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateExploreNow" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Need Counselling form  is visible in Author Header">
+		<classes>
+			<class name="DiscoverCollege.Author">
+				<methods>
+					<include name="ValidateNeedCounsellingform" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- Banner -->
+
+	<test name="Validate Banner tab is visible in the College page">
+		<classes>
+			<class name="DiscoverCollege.Banner">
+				<methods>
+					<include name="ValidateBanner" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Calculate Total No of the Banner in the college page">
+		<classes>
+			<class name="DiscoverCollege.Banner">
+				<methods>
+					<include name="CalculateTotalNoOfBanner" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate Click on each banner And check on the Banner it will redirect or not">
+		<classes>
+			<class name="DiscoverCollege.Banner">
+				<methods>
+					<include name="validateAllBannerLinks" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- College -->
+	<test name="Validate Click on first College and check it is clickable">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="TestClickOnCollege" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate exploreNow button is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateExploreNowButtonVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Counselling form is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateNeedCounselling" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Search Box field is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateSearchField" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Explore now Box is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ExploreNow" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate logo is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateLogo" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate all the information that is visible on the college homepage.">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="TestValidateCollegeInformation" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the college page by clicking on all the tabs and verifying them ">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="collectAndClickAllUrls" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate whether all the URLs coming from the backend are correct or not in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="testValidateAllCollegeUrls" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Apply Now button is visible in the College page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateApplyNowIsVisibleonBanner" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Author is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateManager" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Footer  is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatefooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Total link  in Footer  is visible in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="VerifyFooterLinkcountIncollegepage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Social Link is visible in Footer in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatesocialicon" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Copy right  is visible in Footer in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatecopyright" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Pages is visible in Footer in the college page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatepageinfooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<!-- Test Autormation for the Colleges -->
+	<!-- CollegeListing -->
+
+	<test
+		name=" Validate College listing page will scroll and scrape all the college names.">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ScrapAlltheCollegesname" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate inside the College listing page college is clickable.">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateCollege" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate logo is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatelogoincollegelisting" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate click into the collegeInfo tab validate clickable  or not in the College listing">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateCollegeInfoNewTab" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate click into the courses button and validate clickable  or not in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateCoursesInfoNewTab" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate click into the fees button and validate clickable  or not in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateFeesInfoNewTab" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate button in review and rating button in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateReviewsAndRatings" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate Admission button is working in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateAdmission" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate placement  button is working in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validatePlacements" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name=" Validate Cutoff button is working in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateCutoff" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate Seemore button is visible  in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateSeeMoreButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate Apply now button is visible  in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="validateApplyNowButtonVisibility" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate Apply now button is clickable and verify popup is open  in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateApplyNowPopup" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate Click on the CheckNow Visiblity button is clickable and verify popup is open  in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="ValidateCheckVisibilityPopup" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name=" Validate check on the package is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.College">
+				<methods>
+					<include name="Validatepackage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- Content writer Name is visible -->
+
+	<test
+		name="Validate check on the package is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="ContentwriterNamevisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate see more button is working">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="validateMorebutton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate see more button is workable or not">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="TestReadMoreButtonClickable" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on the “Read Less” button under the content writer section on the college listing page and validate it">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="clickOnReadLessButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on the “Read More” button and validate whether the page is scrolling or not in the collegelisting page.">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="ScrollDownUptoReadlessButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the data visible under the Content Writer tab to check whether it is displaying correctly or not..">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="Validatecontent" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="After clicking on the “Read More” button, validate the paragraph in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="validateAllTheDataInParagraph" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="College listing page, after clicking “Read More,” scroll to the “Read Less” section and validate if the button is visible.">
+		<classes>
+			<class name="DiscoverCollege.ContentWriter">
+				<methods>
+					<include name="ScrollDownUptoReadlessButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- All the test case regarding for the filter  -->
+
+	<test
+		name="Validaten Filter functinality is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="validateFilterBoxIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validaten FilterBy text  is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="ValidatefiltertextIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Print all the visible filter options in the console on the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="PrintoptioninfilterBy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate All the Filter option According to the expected in the college Listing page ">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="validateAllFilterByOptions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Click on the Filter options one by one and validate Button is working in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="ClickOneByoneFilteropions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate After click on the filter option search field is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="ValidateAfterClickinputFieldisVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate After click on the Filter options search Input field is visible and enter invalid input check No Data found message visible ">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="EnterintothesearchField" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Enter some input in the filter option, then erase it, and validate whether it is working correctly or not in the College listing">
+		<classes>
+			<class name="DiscoverCollege.Filter">
+				<methods>
+					<include name="validateClearButtonRemovesNoDataMessage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- All the test case regarding for the Footer in the College Listing page  -->
+
+	<test
+		name="Verify count total Number of the footer links in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="VerifyFooterLinksCountAndText" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate whether all the Footer link or text match the expected ones or not in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="VerifyFooterLinksCount" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Footer is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="ValidateFooterVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate Pages is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="ValidatePagesIsvisibleinFooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate social icon is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="ValidateSocialIconIncollege" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate CopyRight  icon is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.Footer">
+				<methods>
+					<include name="ValidateCopyrightInfooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- Test Autormation for the Colleges -->
+	<!-- All the test case regarding for the Header in the College Listing page  -->
+
+	<test name="Validate header is visible in the college Listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="Validateheader" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate Click on the Home button and validate it will redirect into the College Hai Home page or not">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="clickonHomeButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate Content writer name is visible in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="ContentwriterNamevisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate read morename button is visible in the College listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="validatereadMorebutton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate Click on the readMore button and verify is it clickable or not in the collegelisting page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="TestReadMoreButtonClickable" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate from the college listing page that clicking on the logo redirects to the homepage.">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="verifyLogoRedirectsToHomepage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate the url for the college listing page.">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="getCurrentUrl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate the Need Counselling page is visible in the  college listing page.">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="ValidateNeedCounselling" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="Validate hover into the Explorenow button in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="HoverExploreNowButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate search bar is visible in the college listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="VerifysearchBarIsVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Validate search bar click opens popup on college listing page">
+		<classes>
+			<class name="DiscoverCollege.HomeHeader">
+				<methods>
+					<include name="verifySearchBoxPopup" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Pages -->
+
+	<!-- All the test case regarding for the About us page in the College
+	collegehai  -->
+
+
+	<test name="Validate About us button is visible in the footer">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="Aboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify that click on the About us button in the college hai">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ClickonAboutpage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Verify that Need counselling form is enable in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidateNeedcounsellinginAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify that search bar is enable in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidateSearchBoxVisibleinAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify that copy right  is enable in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include
+						name="ValidateCopyrightinFooterinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify that Explore Button is Visible  in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidateExplorebuttonVisibleinAboutuspage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify that logo is visible is visible in the  About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidateLogoinAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate If we enter the Invalid input into the Searchfield so Text is visible in the Nab bar">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="EnterInvalidinputintoSearchFieldinAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate If we enter the valid  input into the Searchfield so Data found easily">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="EnterinputintoSearchFieldinAboutUs" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate in the footer logo is visible and Validate logo is clickable or not">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ClickonfooterlogoinAboutuspage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate footer crousel button is clickable or not">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="clickonfootercrouselButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the Paragraph in the  (P)> tage">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="PrintParagraphInConsoleAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Click on the button our offerings">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="clickbuttonOurofferings" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate fill form is working fine the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="fillForminAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Social Icon is visible in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidatesocialiconinContachtus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the url in the footer section in the About us page">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="Validatealltheurlinfooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the footer link is visible in the About us page.">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidatetotalfooterlinkinAboutus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate All the pages  is visible in the About us page.">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="ValidatePagesIsvisibleinFooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate crousel is working properly in the Left or right button">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include name="Validateclickleftorrightcrouselourstudnetsay" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate Hover in the Discover button">
+		<classes>
+			<class name="Pages.AboutUs">
+				<methods>
+					<include
+						name="validateDiscoverPopupOpensAndCollegesInIndiaIsVisibleinTermsandConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Contact us Test case -->
+
+	<test name="Validate Contact us page button is visible in the Footer">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="Contactus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Contact us page button is clickable or not">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="Clickoncontactuspage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate Need counselling  page  is Visible in the Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateNeedcounsellingisvisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate search box is visible in the Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateSearchBoxVisibleinContactus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate enter Valid input in the Search box in the contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="EnterinputintoSearchField" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate enter Invalid input in the Search box in the contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="EnterInvalidinputintoSearchField" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate Logo in the contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateLogo" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Explore Button is visible  in the contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateExplorebuttonVisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate hover into the Discover button in the Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidarehoverintotheDiscoverbutton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate Get In touch is visible in the Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateGetInTouchInContactUsPage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate user fill all the Details in the  Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="FillDetails" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate user fill all the Details using button All online courses in the  Contact us page">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="FilldetailsUsingCrousel" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate copy right button is visible in the Homepage">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateCopyrightinFooterinContactus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate All the Social Icon is visible in the Homepage">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidatesocialiconinContachtus" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate  the Footer is visible in the Homepage">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="ValidateAllcollegefooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate  All Total Number of the  Footer Link is visible in the Homepage">
+		<classes>
+			<class name="Pages.ContactUs">
+				<methods>
+					<include name="Validatetotalfooterlink" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Terms and conditions us Test case -->
+
+
+	<test
+		name="Validate in the Footer Terms and conditions page is visible in the Footer">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ValidateTermsConditionsbuttononHomepage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Social Icons is visible in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ValidatesocialiconinTermsandConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Copy right  is visible in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include
+						name="ValidateCopyrightinFooterinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate Hover  the Discover button and validate popup open in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include
+						name="validateDiscoverPopupOpensAndCollegesInIndiaIsVisibleinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Explore Button is visible and validate popup open in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include
+						name="ValidateExplorebuttonVisibleinTermsandConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate Logo is visible in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ValidateLogoinTermsandConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Enter invalid input into the  search field in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include
+						name="EnterInvalidinputintoSearchFieldinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Enter Valid input into the  search field in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="EnterinputintoSearchFieldinTermsandCondtions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate   search field is visible in the Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ValidateSearchBoxVisibleinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate  url of the  Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ValidatedataiTerms_Conditionsurl" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate  all the Text is write in the Paragraph format in the  Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="PrintParagraphInConsoleTermsAndConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Scroll All over the Page  in the  Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ScrollTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Click on the Footer crousel button  in the  Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="clickonfootercrouselButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Click on the Footer logo  in the  Terms and Conditions page">
+		<classes>
+			<class name="Pages.TermsAndConditions">
+				<methods>
+					<include name="ClickonfooterlogoinTerms$conditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<!-- Privacy Policy Test case -->
+
+	<test name="Validate Privacy policy Button is visible in the Homepage ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="privacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate click on the privacy policy page and validate the url ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ClickonthePrivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Need Counselling page in the privacy policy page ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidateNeedcounsellinginprivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Validate searchbox inside the privacy policy page ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidateSearchBoxVisibleinprivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Validate copyright Text is visible  the privacy policy footer page ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include
+						name="ValidateCopyrightinFooterinTermsandconditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate Explore button  is visible  the privacy policy  page ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidateExplorebuttonVisibleinprivacyolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Validate logo  is visible  the privacy policy  page ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidateLogoinprivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Validate Hover into the Discover button and click on the India and check button is clickable ">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include
+						name="validateDiscoverPopupOpensAndCollegesInIndiaIsVisibleinTermsandConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Verify that entering invalid input in the Privacy Policy search field displays the correct validation message">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include
+						name="EnterInvalidinputintoSearchFieldinprivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Verify that entering valid input in the Privacy Policy search field displays the correct validation message">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="EnterinputintoSearchFieldinprivacypolicy" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Verify that click on the footer logo is clickable in the privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="Clickonfooterlogoinprivacypolicypage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test
+		name="Verify that click on the footer crousel button near the footer  is clickable in the privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="clickonfootercrouselButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="All data on the Privacy page is wrapped inside the P tag">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="validateAlldataintoPtags" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	
+	<test name="Validate Social icon is visible in the Privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="Validatesocialiconinprivacypolicypage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="Validate url  is visible in the Footer in the privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="Validatealltheurlinfooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	<test name="Validate total Number of the footer link in the privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="Validatetotalfooterlinkinprivacypolicypage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="All the pages are visible in the footer under the Privacy Policy section.">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidatePagesIsvisibleinFooter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="Fill All the Details in the Need counselling page in the Privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="FillDetailsinNeedCounsellings" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	<test name="Fill All the Details in the Need counselling page using click the Online classes button in the Privacy policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="fillDetailsusingcrouselinOnlineclass" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="“Validate that the Need Counselling page is visible in the footer on the Privacy Policy page">
+		<classes>
+			<class name="Pages.privacyPolicy">
+				<methods>
+					<include name="ValidateNeedcounsellingbuttonvisible" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+</suite>
